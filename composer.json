@@ -14,15 +14,15 @@
   ],
   "require": {
     "php": ">=7.2",
-    "guzzlehttp/guzzle": "^6.3|^7.0",
+    "guzzlehttp/guzzle": "^6.3|^7.15.1",
     "psr/log": "^1.1",
     "ext-json": "*",
     "z4kn4fein/php-semver": "^2.0",
     "psr/http-client": "^1.0"
   },
   "require-dev": {
-    "phpunit/phpunit": "~7.0|^8",
-    "illuminate/cache": "^6.0",
+    "phpunit/phpunit": "~7.0|^8.5.51",
+    "illuminate/cache": "^7.0",
     "psr/simple-cache": "^1.0",
     "psr/cache": "^1.0",
     "phpstan/phpstan": "^1.0",
